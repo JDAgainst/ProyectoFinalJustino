@@ -1,0 +1,495 @@
+/* estilos.css */
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+    color: #444444;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-family: "Roboto Slab", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+}
+
+.boton {
+    color: #f1f1f1;
+    text-decoration: none;
+    padding: 12px 30px;
+    background-color: #8f3faf;
+    font-size: 1em;
+    border-radius: 3px;
+    transition: background-color 0.3s, transform 0.3s;
+    display: inline-block;
+}
+
+.boton:hover {
+    background-color: #6a2d85;
+    transform: translateY(-3px);
+}
+
+/* Diseño de la navegación */
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #4d4d4d;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+    text-decoration: none;
+    color: #f1f1f1;
+    font-weight: 700;
+    font-size: 28px;
+    font-family: Pacifico, serif;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+nav ul li {
+    text-align: center;
+    width: 100%;
+}
+
+nav ul li a {
+    display: inline-block;
+    padding: 10px 0;
+    width: 100%;
+    text-decoration: none;
+    color: #f1f1f1;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #6a2d85;
+}
+
+/* Diseño de la cabezera header */
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('UTP.jpg') no-repeat center center;
+    background-size: cover;
+    color: #f1f1f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 150px 20px 80px;
+    margin-top: 60px;
+}
+
+.header-content {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra horizontalmente los elementos internos */
+    justify-content: center; /* Centra verticalmente los elementos internos */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s;
+    text-align: center; 
+    width: 100%; 
+}
+
+header p {
+    margin-bottom: 2em;
+    max-width: 600px;
+    font-size: 1.2rem;
+    animation: fadeInUp 1s;
+    text-align: center; 
+    width: 100%; 
+}
+
+/* Sección épocas */
+#epocas {
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9f9f9;
+}
+
+#epocas h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2.2rem;
+    color: #4d4d4d;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 800px;
+    font-size: 1.1rem;
+}
+
+.epocas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.epoca-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.epoca-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.epoca-img-container {
+    position: relative;
+    overflow: hidden;
+    height: 200px;
+}
+
+.epoca-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.epoca-card:hover .epoca-img-container img {
+    transform: scale(1.1);
+}
+
+.epoca-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(143, 63, 175, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.epoca-card:hover .epoca-overlay {
+    opacity: 1;
+}
+
+.epoca-overlay span {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.epoca-content {
+    padding: 20px;
+}
+
+.epoca-content h3 {
+    margin-bottom: 10px;
+    color: #8f3faf;
+    font-size: 1.4rem;
+}
+
+.epoca-content p {
+    color: #666;
+}
+
+/* Sección video */
+#video {
+    padding: 80px 20px;
+    background-color: #8f3faf;
+    color: #f1f1f1;
+    text-align: center;
+}
+
+.video-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#video h2 {
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    margin-bottom: 20px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+#video p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* Sección contacto */
+#contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #4d4d4d;
+    color: #f1f1f1;
+}
+
+#contacto h2 {
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+#contacto > p {
+    margin-bottom: 40px;
+    max-width: 600px;
+    font-size: 1.1rem;
+}
+
+.contacto-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.3s;
+}
+
+.contacto-item:hover {
+    transform: translateY(-5px);
+}
+
+.contacto-icon {
+    font-size: 1.5rem;
+}
+
+.contacto-item a {
+    color: #f1f1f1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contacto-item a:hover {
+    color: #8f3faf;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #f1f1f1;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    animation: slideUp 0.3s;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #8f3faf;
+    transition: color 0.3s;
+}
+
+.close-modal:hover {
+    color: #6a2d85;
+}
+
+.modal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+    color: #8f3faf;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Media Queries */
+@media screen and (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 30px;
+    }
+    
+    nav ul {
+        flex-direction: row;
+        width: auto;
+        justify-content: flex-end;
+    }
+    
+    nav ul li {
+        width: auto;
+    }
+    
+    nav ul li a {
+        padding: 20px 15px;
+    }
+    
+    header {
+        height: 70vh;
+        justify-content: center;
+        padding-top: 100px;
+    }
+    
+    header h1 {
+        font-size: 3.5rem;
+    }
+    
+    #epocas, #video, #contacto {
+        padding: 100px 20px;
+    }
+    
+    .epocas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .epocas-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    header h1 {
+        font-size: 4rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .epocas-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .contacto-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Épocas de la Tecnología</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">Épocas Tecnológicas</a>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#epocas">Épocas</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <div class="header-content">
+            <h1>Evolución de la Tecnología</h1>
+            <p>Descubre las 6 épocas más importantes en la historia de la computación y cómo han transformado nuestro mundo.</p>
+            <a href="#epocas" class="boton">Explorar Épocas</a>
+        </div>
+    </header>
+
+    <section id="epocas">
+        <h2>Épocas de la Tecnología</h2>
+        <p class="section-intro">Haz clic en cada imagen para descubrir más detalles sobre cada época tecnológica.</p>
+        
+        <div class="epocas-grid">
+            <div class="epoca-card" data-epoca="1">
+                <div class="epoca-img-container">
+                    <img src="epocamecanica.jpg"Mecánica>
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época Mecánica</h3>
+                    <p>Los primeros dispositivos de cálculo mecánicos</p>
+                </div>
+            </div>
+            
+            <div class="epoca-card" data-epoca="2">
+                <div class="epoca-img-container">
+                    <img src="valvulas.png" alt="Válvulas">
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época de las Válvulas</h3>
+                    <p>Las primeras computadoras electrónicas</p>
+                </div>
+            </div>
+            
+            <div class="epoca-card" data-epoca="3">
+                <div class="epoca-img-container">
+                    <img src="Transistores.jpg" alt="Transistores">
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época de los Transistores</h3>
+                    <p>Revolución con componentes más pequeños y eficientes</p>
+                </div>
+            </div>
+            
+            <div class="epoca-card" data-epoca="4">
+                <div class="epoca-img-container">
+                    <img src="circuitos.jpg" alt="Circuitos Integrados">
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época de los Circuitos Integrados</h3>
+                    <p>Miniaturización y aumento de la potencia</p>
+                </div>
+            </div>
+            
+            <div class="epoca-card" data-epoca="5">
+                <div class="epoca-img-container">
+                    <img src="microprocesadores.jpg" alt="Microprocesadores">
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época de los Microprocesadores</h3>
+                    <p>La computadora personal al alcance de todos</p>
+                </div>
+            </div>
+            
+            <div class="epoca-card" data-epoca="6">
+                <div class="epoca-img-container">
+                    <img src="IA.jpg" alt="Inteligencia Artificial">
+                    <div class="epoca-overlay">
+                        <span>Ver detalles</span>
+                    </div>
+                </div>
+                <div class="epoca-content">
+                    <h3>Época de la IA y Conectividad</h3>
+                    <p>Computación inteligente e interconexión global</p>
+                </div>
+            </div>
+        </div>
+        <!-- Audio en esquina inferior derecha -->
+<audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+</audio>
+    </section>
+   
+
+    <section id="video">
+        <div class="video-container">
+            <h2>Evolución Tecnológica en Video</h2>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/7MA9_O2WKsU?si=aeU4iqb7nj0BbNET" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p>Descubre en este video cómo ha evolucionado la tecnología a lo largo de las décadas.</p>
+        </div>
+    </section>
+
+
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Tienes preguntas sobre la evolución tecnológica? ¡Contáctanos!</p>
+        <div class="contacto-info">
+            <div class="contacto-item">
+                <div class="contacto-icon">📞</div>
+                <p><a href="tel:xx55555555">(507) 0111-2222</a></p>
+            </div>
+            <div class="contacto-item">
+                <div class="contacto-icon">✉️</div>
+                <p>Correo: <a href="mailto:upclasssVillarreal@gmail.com">upclasssVillarreal@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Diseñado por Juan Villarreal | Evolución Tecnológica</p>
+    </footer>
+
+    <!-- Modal para mostrar detalles de cada época -->
+    <div class="modal" id="epocaModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImg" src="" alt="" class="modal-img">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script>
+        // Datos de las épocas tecnológicas
+        const epocasData = {
+            1: {
+                title: "Época Mecánica (1642-1945)",
+                description: "Esta época se caracteriza por el desarrollo de dispositivos mecánicos para realizar cálculos. Comienza con la Pascalina de Blaise Pascal (1642) y la máquina diferencial de Charles Babbage (1822). Estos dispositivos utilizaban engranajes y palancas para realizar operaciones matemáticas básicas. La máquina analítica de Babbage, aunque nunca se construyó completamente, sentó las bases conceptuales de la computación moderna con su diseño que incluía memoria, unidad de procesamiento y entrada/salida de datos.",
+                img: "mecanica2.jpg"
+            },
+            2: {
+                title: "Época de las Válvulas (1946-1957)",
+                description: "Con la invención de las válvulas de vacío, surgieron las primeras computadoras totalmente electrónicas como ENIAC (1946) y UNIVAC I (1951). Estas máquinas eran enormes, consumían mucha energía y generaban gran cantidad de calor. A pesar de sus limitaciones, representaron un avance fundamental al permitir cálculos a velocidades nunca antes vistas. La programación se realizaba mediante cables y interruptores, y estas computadoras se utilizaban principalmente para cálculos científicos y militares.",
+                img: "valvulas2.jpg"
+            },
+            3: {
+                title: "Época de los Transistores (1958-1964)",
+                description: "El invento del transistor en 1947 (premio Nobel en 1956) revolucionó la computación. Los transistores reemplazaron a las válvulas, permitiendo computadoras más pequeñas, rápidas, confiables y con menor consumo energético. Surgieron lenguajes de programación de alto nivel como FORTRAN y COBOL, y se desarrollaron sistemas operativos básicos. Empresas como IBM dominaron el mercado con mainframes como el IBM 1401, que popularizó el uso comercial de las computadoras.",
+                img: "transistores2.jpg"
+            },
+            4: {
+                title: "Época de los Circuitos Integrados (1965-1971)",
+                description: "La integración de múltiples transistores en un solo chip (circuito integrado) permitió una mayor miniaturización y reducción de costos. Esto llevó al desarrollo de las minicomputadoras, más accesibles para empresas medianas y universidades. Se popularizaron los sistemas de tiempo compartido, permitiendo que múltiples usuarios interactuaran simultáneamente con una computadora. También se estandarizaron los lenguajes de programación como BASIC y se desarrollaron interfaces más amigables para los usuarios.",
+                img: "circuitos2.jpg"
+            },
+            5: {
+                title: "Época de los Microprocesadores (1972-2010)",
+                description: "La creación del microprocesador (Intel 4004 en 1971) permitió colocar toda la unidad central de procesamiento en un solo chip. Esto llevó a la revolución de las computadoras personales con modelos como el Apple II, IBM PC y compatibles. Surgió la industria del software comercial, interfaces gráficas (Macintosh, Windows) e Internet se popularizó. La Ley de Moore (que predijo la duplicación de transistores cada dos años) se mantuvo vigente, impulsando un crecimiento exponencial en la capacidad de procesamiento.",
+                img: "microprocesadores2.jpg"
+            },
+            6: {
+                title: "Época de la IA y Conectividad (2011-Actualidad)",
+                description: "Caracterizada por la computación en la nube, dispositivos móviles, Internet de las Cosas (IoT) e inteligencia artificial. Las redes sociales y plataformas digitales transformaron la comunicación y el comercio. El aprendizaje automático y las redes neuronales permitieron avances significativos en reconocimiento de voz, visión por computadora y procesamiento del lenguaje natural. La computación cuántica emerge como la próxima frontera, prometiendo resolver problemas actualmente intratables para las computadoras clásicas.",
+                img: "IA2.jpg"
+            }
+        };
+
+        // Seccion: de la Funcionalidad del modal
+        const modal = document.getElementById('epocaModal');
+        const modalImg = document.getElementById('modalImg');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+        const closeModal = document.querySelector('.close-modal');
+
+        // Seccion de: Abrir modal al hacer clic sobre alguna época
+        document.querySelectorAll('.epoca-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const epocaId = this.getAttribute('data-epoca');
+                const epoca = epocasData[epocaId];
+                
+                modalImg.src = epoca.img;
+                modalTitle.textContent = epoca.title;
+                modalDescription.textContent = epoca.description;
+                
+                modal.style.display = 'flex';
+            });
+        });
+
+        // Cerrar modal
+        closeModal.addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+
+        // Cerrar modal al hacer clic fuera del contenido
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
